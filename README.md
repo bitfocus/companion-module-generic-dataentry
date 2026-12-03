@@ -9,7 +9,11 @@ For more information see [HELP.md](./companion/HELP.md) and [LICENSE](./LICENSE)
 
 ## Version History
 
-### 1.0.3 (2026-07-221)
+### 1.0.4 (2026-12-03)
+
+- chore: update to node26
+  
+### 1.0.3 (2026-07-22)
 
 - fix: preset text color defaulting to black
 - chore: update dependencies
